@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Virtual PrintMax</title>
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="container-fluid">
+        <div class="row" id="contacto-inicio">
+            <div class="col-lg-auto col-md-12">Correo: ventas@PrintMax.com</div>
+            <div class="col-lg-auto col-md-12">Teléfono: 01-3318542</div>
+            <div class="col-lg-auto col-md-12">Dirección: Avenida Petit Thouars 4621, Miraflores, Lima</div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <!-- Logo a la izquierda -->
+            <a class="navbar-brand" href="#">
+                <img src="imagenes/logoPRINTMAXXX.png" alt="Logo" width="250" height="auto">
+            </a>
+
+            <!-- Botón hamburguesa en mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menú -->
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="index.html" target="_blank" class="inicio-botones">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mision-vision.html" target="_blank" class="inicio-botones">Quienes somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="productos.html" target="_blank" class="inicio-botones">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="soporte.html" target="_blank" class="inicio-botones">Soporte</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="pagos-envios.html" target="_blank" class="inicio-botones">Pagos y envios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contactanos.html" target="_blank" class="inicio-botones">Contactanos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container" id="conta-formulario">
+        <h1> ESTAMOS PARA ATENDERTE</h1>
+
+        <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label">Nombre Completo</label>
+            <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Leonardo Jesus">
+        </div>
+        <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label">Apellidos Completo</label>
+            <input type="text" class="form-control" id="exampleFormControlInput2" placeholder="Trigueros Martinez">
+        </div>
+        <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label">Numero de Telefono</label>
+            <input type="tel" class="form-control" id="exampleFormControlInput3" placeholder="986-151-340">
+        </div>
+        <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="exampleFormControlInput4" placeholder="name@example.com">
+        </div>
+        <div class="mb-3">
+            <label for="exampleFormControlTextarea1" class="form-label">Mensaje</label>
+            <textarea class="form-control" id="exampleFormControlTextarea1" rows="5"></textarea>
+        </div>
+        <div class="conta-boton">
+            <button type="button" class="btn btn-primary" onclick="msjcontactanoes('exampleFormControlInput1','exampleFormControlInput2','exampleFormControlInput3','exampleFormControlInput4','exampleFormControlTextarea1')">Enviar Consulta</button>
+        </div>
+    </section>
+
+    <section class="container" id="conta-redes">
+        <div class="row">
+            <div class="card mb-3">
+                <div class="row g-0" id="conta-fila">
+                    <div class="col-md-4">
+                        <img src="imagenes/logowassap.jpg" class="img-fluid rounded-start" alt="...">
+                    </div>
+                    <div class="col-md-8" id="conta-detalle">
+                        <div class="card-body">
+                            <h5 class="card-title">Comuníquese con Nosotros:</h5>
+                            <ul class="list-unstyled">
+                                <li>Whatsapp: 904 602 193</li>
+                                <li>Central Telefónica: (01)-221-1287</li>
+                                <li>Instagram: @PrintMaxPeru</li>
+                                <li>TikTok: @PrintMaxOficial</li>
+                                <li>Facebook: /PrintMaxSoluciones</li>
+                            </ul>
+                            <p class="card-text"><small class="text-body-primary">atendemos las 24 horas</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Modal Bootstrap -->
+    <div class="modal fade" id="contactanosmodal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <!-- Encabezado -->
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title">MUCHAS GRACIAS POR SU TIEMPO SE ENVIO SU CONSULTA !!!!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <!-- Cuerpo -->
+                <div class="modal-body">
+
+                    <div id="iddatos"></div>
+
+                    <div id="idtel"></div>
+
+                    <div id="idcorreo"></div>
+
+                    <div id="idmensaje"></div>
+
+                </div>
+                <!-- Pie -->
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="container" id="inicio-pie">
+        <div class="card text-bg-dark" id="mapa-inicio">
+            <!-- Aquí va el mapa incrustado -->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6501.748227310974!2d-77.0320091876033!3d-12.108802488083372!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c814c6af8f59%3A0x14020d73d670ae84!2sAv.%20Petit%20Thouars%204621%2C%20Miraflores%2015046!5e1!3m2!1ses-419!2spe!4v1777007554531!5m2!1ses-419!2spe"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" class="card-img">
+            </iframe>
+
+            <div class="card-body">
+                <h4 class="card-title">Nuestra Ubicacion</h4>
+            </div>
+        </div>
+
+        <div class="caja-pie">
+            <div class="row" id="inicio-informacion">
+                <div class="col-lg-3 col-md-6" id="inicio-infocol">
+                    <h4>Contactenos</h4>
+                    <ul>
+                        <li>Avenida Petit Thouars 4621, Miraflores, Lima</li>
+                        <li>Telefono: 01-3318542</li>
+                        <li>Correo: ventas@PrintMax.com</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6" id="inicio-infocol">
+                    <h4>Seguridad</h4>
+                    <ul>
+                        <li>Politica de Envio</li>
+                        <li>Devoluciones</li>
+                        <li>Pagos y Envios</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-12" id="inicio-infocol">
+                    <h4>Soporte</h4>
+                    <ul>
+                        <li>FAQ</li>
+                        <li>Chat en línea</li>
+                        <li>Atención personalizada</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <p>Tienda Virtual PrintMax— Todos los derechos reservados</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"> </script>
+    <script src="scrip.js"></script>
+</body>
+
+</html>

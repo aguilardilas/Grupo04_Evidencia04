@@ -1,0 +1,608 @@
+* {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body {
+    background-color: #C5C5C4;
+}
+
+#contacto-inicio {
+    background-color: #033A44;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px;
+}
+
+#contacto-inicio p {
+    padding: 0px;
+}
+
+.inicio-botones {
+    display: block;
+    text-decoration: none;
+    color: #0A0A0A;
+    background-color: white;
+    padding: 15px;
+    border-radius: 20px;
+    margin: 8px;
+    width: 120px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.inicio-botones:hover {
+    background-color: #0A0A0A;
+    color: white;
+}
+
+#mapa-inicio {
+    text-align: center;
+    background-color: #056070;
+    padding: 5px;
+}
+
+#inicio-informacion {
+    background-color: #242423;
+    justify-content: space-around;
+    padding: 10px;
+    margin: 0px;
+}
+
+#inicio-infocol {
+    background-color: #C5C5C4;
+    color: #0A0A0A;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+#inicio-titulo-s1 {
+    background-color: #574E4C;
+    color: white;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+#inicio-caracteristicas {
+    background-color: white;
+    padding: 10px;
+    font-style: italic;
+}
+
+#inicio-tituloofertasimpresoras {
+    background-color: #030F44;
+    color: white;
+    padding: 10px;
+}
+
+#inicio-cardofimpresora {
+    background-color: #030F44;
+    color: white;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#inicio-filaimpresoras {
+    background-color: #033A44;
+    align-items: stretch;
+    padding: 10px;
+}
+
+#inicio-card {
+    height: 100%;
+    margin: auto;
+}
+
+#mapa-inicio .card-body {
+    background-color: #030F44;
+}
+
+footer p {
+    text-align: right;
+    background-color: #056070;
+    color: white;
+}
+
+/* img {
+    width: 250px;
+    height: auto;
+    border-radius: 10px;
+} */
+
+#inicio-contenedormarca {
+    padding: 10px;
+    color: white;
+    background-color: #242423;
+    margin-bottom: 5px;
+}
+
+#inicio-marca {
+    margin-bottom: 5px;
+}
+
+#inicio-marca img {
+    background-color: white;
+}
+
+#inicio-marca h5 {
+    color: #0A0A0A;
+}
+
+#inicio-pie {
+    background-color: #033A44;
+    padding: 5px;
+}
+
+#inicio-filaimpresoras .btn:hover {
+    background-color: #0A0A0A;
+    color: #959597;
+}
+
+#inicio-filaimpresoras .col-12 {
+    margin-bottom: 3px;
+}
+
+/* ------------------estilos de productos */
+#prod-caja {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+#prod-filaproductos .card-body {
+    background-color: #056070;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#prod-filaproductos .card {
+    height: 100%;
+    border-radius: 50px;
+    overflow: hidden;
+    justify-content: center;
+}
+
+#prod-filaproductos {
+    align-items: stretch;
+    margin-bottom: 10px;
+}
+
+#pro-impresoras {
+    margin-bottom: 5px;
+    background-color: #033A44;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+#pro-impresoras h2 {
+    text-decoration: underline;
+}
+
+#prod-filaproductos .btn:hover {
+    background-color: #030F44;
+    font-style: italic;
+}
+
+/* ------------------estilos de productos */
+
+/* ------------------estilos de quienes somos */
+#mision-caja {
+    display: flex;
+    justify-content: center;
+}
+
+#mision-detalle {
+    padding: 10px;
+    background-image: url("imagenes/fachadaprintmax.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin-bottom: 10px;
+}
+
+#mision-contenedor .card {
+    height: 580px;
+    overflow: hidden;
+    justify-content: center;
+    opacity: 0.70;
+    padding: 10px;
+}
+
+#mision-titu {
+    text-align: center;
+    padding: 10px;
+    background-color: #056070;
+    color: white;
+}
+
+/* ------------------estilos de quienes somos */
+
+/* ------------------estilos de contactanos */
+#conta-fila {
+    padding: 15px;
+}
+
+#conta-redes .card {
+    margin-top: 10px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #0A0A0A;
+}
+
+#conta-detalle {
+    background-color: #030F44;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 250px;
+
+}
+
+#conta-formulario {
+    background-color: #0A0A0A;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 5px;
+}
+
+#conta-formulario h1 {
+    text-align: end;
+    font-style: italic;
+}
+
+.conta-boton {
+    text-align: center;
+}
+
+#conta-formulario .btn {
+    background-color: #959597;
+    color: #0A0A0A;
+}
+
+#conta-formulario .btn:hover {
+    background-color: #033A44;
+    color: white;
+}
+
+/* ------------------estilos de contactanos */
+
+/* ------------------estilos de pagos ye envios */
+
+.pagoimagen {
+    opacity: 0.7;
+    color: white;
+    background-color: #d7d9e7e5;
+    padding: 25px;
+    margin: auto;
+    background-image: url(https://www.global66.com/blog/wp-content/uploads/2023/04/pago-contra-entrega-que-es-y-como-aplicarlo.jpg);
+    background-size: cover;
+    min-height: 100vh;
+}
+
+
+
+.pagostitulo {
+    text-align: center;
+    color: white;
+    background-image: url(https://plus.unsplash.com/premium_photo-1701590725721-add548ecdf61?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Zm9uZG8lMjBkZWwlMjBzaXRpbyUyMHdlYnxlbnwwfHwwfHx8MA%3D%3D);
+}
+
+.titulo1 {
+    margin-right: 100px;
+    margin-left: 100px
+}
+
+.pagosx {
+    margin-right: 100px;
+    margin-left: 100px
+}
+
+.formadepago {
+
+    color: #0A0A0A;
+    opacity: 0.7;
+    background-color: #DEDAD9;
+    padding: 15px;
+
+}
+
+.formadepago h3 {
+    text-align: center;
+    padding: 15px;
+    text-decoration: underline;
+
+}
+
+.formadepago ul,
+ol {
+    margin-left: 20px;
+}
+
+.pagobancos {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+    background-color: #574E4C;
+    text-align: center;
+}
+
+.pagobancos img {
+    border-radius: 25px;
+    width: 250px;
+    height: 250px;
+    padding: 10px;
+
+}
+
+/* ------------------estilos de pagos ye envios */
+
+/* estilos de la página soporte */
+.titulo {
+    text-align: center;
+    background-color: #0A0A0A;
+    color: white;
+    padding: 25px;
+}
+
+.parrafo {
+    text-align: center;
+}
+
+.subtitulo1 {
+    text-align: center;
+    pad: 15px;
+    background-color: #C5C5C4;
+}
+
+.sopor-te {
+    text-align: center;
+    margin-right: 100px;
+    margin-left: 100px;
+}
+
+.soporte {
+    text-align: center;
+    color: white;
+    background-color: #0A0A0A;
+    padding: 15px;
+
+}
+
+.soporte1 {
+    margin-right: 100px;
+    margin-left: 100px;
+
+}
+
+.soporte-2 {
+    text-align: center;
+    background-color: #959597;
+    padding: 25px;
+    color: black;
+}
+
+.sopor-te1 {
+    margin-right: 100px;
+    margin-left: 100px;
+
+}
+
+.sopor-te2 {
+    margin-right: 100px;
+    margin-left: 100px;
+    background-color: #056070;
+}
+
+.sopor-te3 {
+    margin-right: 100px;
+    margin-left: 100px;
+    background-color: #8FEAFA;
+    padding: 15px;
+}
+
+.sopor-te3 p {
+    padding: 15px;
+}
+
+.sopor-te3 h4 {
+    padding: 15px;
+    text-decoration: underline;
+}
+
+.sopor-te4 {
+    margin-right: 100px;
+    margin-left: 100px;
+    background-color: #033A44;
+    color: white;
+    padding: 15px;
+
+}
+
+.sopor-te4 p {
+    padding: 15px;
+}
+
+.sopor-te4 h4 {
+    padding: 15px;
+    text-decoration: underline;
+}
+
+.sopor-te4 h3 {
+    text-align: center;
+    padding: 15px;
+}
+
+.sopor-te4 ul {
+    padding: 15px;
+    margin-left: 100px;
+}
+
+.soporte-subtitulo {
+    text-align: center;
+    margin-right: 100px;
+    margin-left: 100px;
+    padding: 15px;
+    font-style: italic;
+}
+
+.sopor-te5 {
+    background-color: #F2F2F2;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.sopor-1 {
+    background-color: #F2F2F2;
+
+}
+
+.sopor-2 {
+    background-color: #F2F2F2;
+}
+
+.sopor-3 {
+    background-color: #F2F2F2;
+}
+
+.sopor-4 {
+    padding: 15px;
+}
+
+.imagen-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.imagen-2 img {
+    width: 250px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.sopor-opiniones p {
+    font-weight: bold;
+}
+
+.sopor-opiniones small {
+    font-style: italic;
+}
+
+.tintas-2 {
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    height: 197.36px;
+    margin-right: 15px;
+    margin-left: 250px;
+}
+
+.respuestos-impresora {
+    display: flex;
+    justify-content: space-around;
+    justify-content: space-between;
+    justify-content: center;
+}
+
+#soporteimpresoras {
+    background-color: #040344;
+    color: white;
+    padding: 10px;
+}
+
+#soporte-reparacion {
+    background-color: #034405;
+    color: white;
+    padding: 10px;
+    justify-content: center;
+}
+
+#soportecaja {
+    display: flex;
+    justify-content: center;
+    border-radius: 25px;
+}
+
+#soportefila img {
+    height: 250px;
+}
+
+#soportefila .card-body {
+    background-color: black;
+    color: white;
+
+}
+
+#soportecaja .card {
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+/* estilos de la página soporte */
+
+/* modal de productos */
+#listacompras {
+    text-align: right;
+    padding: 2px;
+    background-color: #030F44;
+    color: white;
+}
+
+#totalcompra {
+    margin-top: 2px;
+    background-color: #0A0A0A;
+    color: #C5C5C4;
+    font-weight: bold;
+    text-align: right;
+    padding: 2px;
+}
+
+/* modal de productos */
+
+/* modal de inicio */
+#iniciomodal .modal-footer {
+    background-color: #030F44;
+}
+
+#iniciomodal .btn-close {
+    background-color: white;
+}
+
+#iniciomodal .modal-header {
+    background-color: #030F44;
+}
+
+#iniciocajafactura {
+    text-align: right;
+    background-color: #242423;
+    color: white;
+}
+
+#iniciomodal .modal-body {
+    background-color: #033A44;
+    color: white;
+    text-align: center;
+    font-style: italic;
+}
+
+#iniciocuerpomsj {
+    background-color: #034405;
+}
+
+#iniciocuerpomsjtot {
+    margin-top: 5px;
+    background-color: #033A44;
+}
+
+/* modal de inicio */

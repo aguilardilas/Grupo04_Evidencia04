@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Virtual PrintMax</title>
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="container-fluid">
+        <div class="row" id="contacto-inicio">
+            <div class="col-lg-auto col-md-12">Correo: ventas@PrintMax.com</div>
+            <div class="col-lg-auto col-md-12">Teléfono: 01-3318542</div>
+            <div class="col-lg-auto col-md-12">Dirección: Avenida Petit Thouars 4621, Miraflores, Lima</div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <!-- Logo a la izquierda -->
+            <a class="navbar-brand" href="#">
+                <img src="imagenes/logoPRINTMAXXX.png" alt="Logo" width="250" height="auto">
+            </a>
+
+            <!-- Botón hamburguesa en mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menú -->
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="index.html" target="_blank" class="inicio-botones">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mision-vision.html" target="_blank" class="inicio-botones">Quienes somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="productos.html" target="_blank" class="inicio-botones">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="soporte.html" target="_blank" class="inicio-botones">Soporte</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="pagos-envios.html" target="_blank" class="inicio-botones">Pagos y envios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contactanos.html" target="_blank" class="inicio-botones">Contactanos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container" id="pro-impresoras">
+        <h2>Impresoras</h2>
+
+        <div class="row" id="prod-filaproductos">
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/impresoraCanon.jpeg" class="card-img-top" alt="Canon Maxify GX-7110 MegaTank">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu1">Canon Maxify GX-7110 MegaTank</h5>
+
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio1">500</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu1','prodprecio1')">Comprar</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/minilabepson.jpeg" class="card-img-top"
+                        alt="Impresora Profesional Minilab Epson">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu2">Impresora Profesional Epson</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio2">550</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu2','prodprecio2')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/impresoraEpsonRollo.jpeg" class="card-img-top"
+                        alt="Impresora Fotográfico HP DesignJet">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu3">Impresora Fotográfico HP</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio3">450</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu3','prodprecio3')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/ImpresoraDoblerollo.jpeg" class="card-img-top"
+                        alt="Impresora Multifuncional Monocromática Epson WorkForce Enterprise AM-M5500">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu4">Impresora Enterprise AM-M5500</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio4">750</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu4','prodprecio4')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row" id="prod-filaproductos">
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/impresoraRecibo.jpeg" class="card-img-top" alt="impresora para recibo">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu5">Impresora de Recibo de págo</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio5">120</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu5','prodprecio5')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/impresaRolloAmariilño.jpeg" class="card-img-top"
+                        alt="Impresora rollo amamrillo Epson">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu6">Impresora Profesional de Scanner Epson</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio6">850</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu6','prodprecio6')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/impresoraCanon.jpeg" class="card-img-top"
+                        alt="Impresora Fotográfico HP DesignJet">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu7">Impresora Fotográfico HP</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio7">450</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu7','prodprecio7')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/impresoraEpson.jpeg" class="card-img-top" alt="Impresora epson">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu8">Imprera Epson a color HP</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio8">1750</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu8','prodprecio8')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="pro-impresoras">
+        <h2>Tintas</h2>
+
+        <div class="row" id="prod-filaproductos">
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/tintaRosada.jpeg" class="card-img-top" alt="Canon PFI-050BK Tinta Nebra 70 ml">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu9">Canon PFI-050BK T.Nebra 70 ml</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio9">250</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu9','prodprecio9')">Comprar</button>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/tintaAamrilla.jpeg" class="card-img-top" alt="Canon PFI-050C Tinta Cyan 70 ml">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu10">Canon PFI-050C T. Cyan 70 ml</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio10">258</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu10','prodprecio10')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/tintaCelesta.jpeg" class="card-img-top" alt="Canon PFI-050M Tinta Magenta 70 ml">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu11">Canon PFI-050M T.Magenta 70 ml</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio11">350</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu11','prodprecio11')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/tintaBrother.jpeg" class="card-img-top"
+                        alt="Canon PFI-050Y Tinta Amarillo 70 ml">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu12">Canon PFI-050Y T.Amarillo 70 ml</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio12">370</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu12','prodprecio12')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row" id="prod-filaproductos">
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/tintatrio.jpeg" class="card-img-top" alt="Epson T215520-AL Tinta Tricolor">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu13">Epson T215520-AL Tinta Tricolor</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio13">103</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu13','prodprecio13')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/tinta662.jpeg" class="card-img-top" alt="Epson T215120-AL Tinta Negra WorkForce">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu14">Epson T215120-AL T.Negra WF.</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio4">122</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu12','prodprecio12')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/tintaRosada.jpeg" class="card-img-top" alt="Canon PFI-050BK Tinta Nebra 70 ml">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu15">Canon PFI-050BK T.Nebra 70 ml</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio15">250</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu15','prodprecio15')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/tintaAamrilla.jpeg" class="card-img-top" alt="Canon PFI-050C Tinta Cyan 70 ml">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu16">Canon PFI-050C T. Cyan 70 ml</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio16">258</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu16','prodprecio16')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="pro-impresoras">
+        <h2>Papeleria</h2>
+
+        <div class="row" id="prod-filaproductos">
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/papel01.jpeg" class="card-img-top"
+                        alt="Papel PP auto adhesivo matte resistente al agua A1">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu17">Papel PP auto adhesivo al agua A1</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio17">152</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu17','prodprecio17')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/papel02.jpeg" class="card-img-top"
+                        alt="Papel fotografico auto adhesivo de alto brillo resistente al agua A0">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu18">Papel fotogr. auto adhesivo brillo</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio18">399</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu18','prodprecio18')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/papel03.jpeg" class="card-img-top" alt="Mica transparente serigrafia A1">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu19">Mica transparente serigrafia A1</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio19">122</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu19','prodprecio19')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/papel04.jpeg" class="card-img-top"
+                        alt="Papel fotografico RC de alto brillo resistente al agua A0">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu20">Papel fotografico RC al agua A0</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio20">281</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu20','prodprecio20')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row" id="prod-filaproductos">
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/papel05.jpeg" class="card-img-top" alt="Epson T215520-AL Tinta Tricolor">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu21">Papel PP auto adhesivo matte A1</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio21">152</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu21','prodprecio21')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/papel06.jpeg" class="card-img-top"
+                        alt="Papel fotografico de alto brillo resistente al agua A1">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu22">Papel fotog de alto resistente A1</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio22">171</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu22','prodprecio22')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/papel02.jpeg" class="card-img-top"
+                        alt="Papel fotografico auto adhesivo de alto brillo resistente al agua A0">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu23">Papel fotogr. auto adhesivo brillo</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio23">399</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu23','prodprecio23')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12" id="prod-caja">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagenes/papel01.jpeg" class="card-img-top"
+                        alt="Papel PP auto adhesivo matte resistente al agua A1">
+                    <div class="card-body">
+                        <h5 class="card-title" id="prodtitu24">Papel PP auto adhesivo al agua A1</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="prodprecio24">152</p>
+                        <button type="button" class="btn btn-dark"
+                            onclick="agregarproducto('prodtitu24','prodprecio24')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal Bootstrap -->
+        <div class="modal fade" id="prodmodal" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <!-- Encabezado -->
+                    <div class="modal-header bg-success text-white">
+                        <h5 class="modal-title">¡GRACIAS POR SU COMPRA!</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <!-- Cuerpo -->
+                    <div class="modal-body">
+
+                        <!-- aqui va la lista de productos -->
+                        <div id="listacompras"></div>
+
+                        <!-- aqui va la sumatoria de precio de los productos -->
+                        <div id="totalcompra"></div>
+
+                    </div>
+                    <!-- Pie -->
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container" id="inicio-pie">
+        <div class="card text-bg-dark" id="mapa-inicio">
+            <!-- Aquí va el mapa incrustado -->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6501.748227310974!2d-77.0320091876033!3d-12.108802488083372!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c814c6af8f59%3A0x14020d73d670ae84!2sAv.%20Petit%20Thouars%204621%2C%20Miraflores%2015046!5e1!3m2!1ses-419!2spe!4v1777007554531!5m2!1ses-419!2spe"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" class="card-img">
+            </iframe>
+
+            <div class="card-body">
+                <h4 class="card-title">Nuestra Ubicacion</h4>
+            </div>
+        </div>
+
+        <div class="caja-pie">
+            <div class="row" id="inicio-informacion">
+                <div class="col-lg-3 col-md-6" id="inicio-infocol">
+                    <h4>Contactenos</h4>
+                    <ul>
+                        <li>Avenida Petit Thouars 4621, Miraflores, Lima</li>
+                        <li>Telefono: 01-3318542</li>
+                        <li>Correo: ventas@PrintMax.com</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6" id="inicio-infocol">
+                    <h4>Seguridad</h4>
+                    <ul>
+                        <li>Politica de Envio</li>
+                        <li>Devoluciones</li>
+                        <li>Pagos y Envios</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-12" id="inicio-infocol">
+                    <h4>Soporte</h4>
+                    <ul>
+                        <li>FAQ</li>
+                        <li>Chat en línea</li>
+                        <li>Atención personalizada</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <p>Tienda Virtual PrintMax— Todos los derechos reservados</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"> </script>
+    <script src="scrip.js"></script>
+
+</body>
+
+</html>

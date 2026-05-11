@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Virtual PrintMax</title>
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header class="container-fluid">
+        <div class="row" id="contacto-inicio">
+            <div class="col-lg-auto col-md-12">Correo: ventas@PrintMax.com</div>
+            <div class="col-lg-auto col-md-12">Teléfono: 01-3318542</div>
+            <div class="col-lg-auto col-md-12">Dirección: Avenida Petit Thouars 4621, Miraflores, Lima</div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <!-- Logo a la izquierda -->
+            <a class="navbar-brand" href="#">
+                <img src="imagenes/logoPRINTMAXXX.png" alt="Logo" width="250" height="auto">
+            </a>
+
+            <!-- Botón hamburguesa en mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menú -->
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="index.html" target="_blank" class="inicio-botones">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mision-vision.html" target="_blank" class="inicio-botones">Quienes somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="productos.html" target="_blank" class="inicio-botones">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="soporte.html" target="_blank" class="inicio-botones">Soporte</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="pagos-envios.html" target="_blank" class="inicio-botones">Pagos y envios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contactanos.html" target="_blank" class="inicio-botones">Contactanos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container">
+        <div class="row" id="inicio-titulo-s1">
+            <div class="col text-center">
+                <h1>PrintMax</h1>
+                <h3>Nuestros Servicios</h3>
+            </div>
+        </div>
+        <div class="row" id="inicio-caracteristicas">
+            <div class="col">
+                <ul>
+                    <li>Envios todo el Peru</li>
+                    <li>Atencion las 24 horas</li>
+                    <li>Mejor calidad</li>
+                </ul>
+            </div>
+            <div class="col">
+                <ul>
+                    <li>Envios todo el Peru</li>
+                    <li>Atencion las 24 horas</li>
+                    <li>Mejor calidad</li>
+                </ul>
+            </div>
+            <div class="col">
+                <ul>
+                    <li>Envios todo el Peru</li>
+                    <li>Atencion las 24 horas</li>
+                    <li>Mejor calidad</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-1">
+        <div class="row text-center">
+            <div class="col" id="inicio-tituloofertasimpresoras">
+                <h3>Nuestra Ofertas de Impresoras</h3>
+                <p>¡Aprovecha nuestras ofertas exclusivas y lleva tu impresión al siguiente nivel!</p>
+            </div>
+        </div>
+        <div class="row" id="inicio-filaimpresoras">
+
+            <div class="col-lg-4 col-12">
+                <div class="card" style="width: 18rem;" id="inicio-card">
+                    <img src="imagenes/impresaRolloAmariilño.jpeg" class="card-img-top" alt="oferta1">
+                    <div class="card-body" id="inicio-cardofimpresora">
+                        <h5 class="card-title" id="iniciotitulo1">Impresora de Sublimación Epson</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="inicioprecio1">540</p>
+                        <small><span id="iniciodescuento1">10</span><span>% descuento</span></small>
+                        <button type="button" class="btn btn-primary"
+                            onclick="agregar('iniciotitulo1','inicioprecio1','iniciodescuento1')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-12">
+                <div class="card" style="width: 18rem;" id="inicio-card">
+                    <img src="imagenes/impresoraCanon.jpg" class="card-img-top" alt="oferta2">
+                    <div class="card-body" id="inicio-cardofimpresora">
+                        <h5 class="card-title" id="iniciotitulo2">Canon Maxify GX-7110 MegaTank</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="inicioprecio2">500</p>
+                        <small><span id="iniciodescuento2">30</span><span>% descuento</span></small>
+                        <button type="button" class="btn btn-primary"
+                            onclick="agregar('iniciotitulo2','inicioprecio2','iniciodescuento2')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-12">
+                <div class="card" style="width: 18rem;" id="inicio-card">
+                    <img src="imagenes/impresoraRecibo.jpeg" class="card-img-top" alt="oferta1">
+                    <div class="card-body" id="inicio-cardofimpresora">
+                        <h5 class="card-title" id="iniciotitulo3">Impresora de Recibo Epson</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="inicioprecio3">440</p>
+                        <small><span id="iniciodescuento3">10</span><span>% descuento</span></small>
+                        <button type="button" class="btn btn-primary"
+                            onclick="agregar('iniciotitulo3','inicioprecio3','iniciodescuento3')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-1">
+        <div class="row text-center">
+            <div class="col" id="inicio-tituloofertasimpresoras">
+                <h3>Nuestra Ofertas de Tintas</h3>
+                <p>Descuentos que imprimen sonrisas: calidad, tecnología y precio justo en un solo clic.</p>
+            </div>
+        </div>
+        <div class="row" id="inicio-filaimpresoras">
+            <div class="col-lg-4 col-12">
+                <div class="card" style="width: 18rem;" id="inicio-card">
+                    <img src="imagenes/tintatrio.jpeg" alt="Epson T215520-AL Tinta Tricolor">
+                    <div class="card-body" id="inicio-cardofimpresora">
+                        <h5 class="card-title" id="iniciotitulo4">Epson T215520-AL Tinta Tricolor</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="inicioprecio4">103</p>
+                        <small><span id="iniciodescuento4">50</span><span>% descuento</span></small>
+                        <button type="button" class="btn btn-primary"
+                            onclick="agregar('iniciotitulo4','inicioprecio4','iniciodescuento4')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-12">
+                <div class="card" style="width: 18rem;" id="inicio-card">
+                    <img src="imagenes/tinta662.jpeg" alt="Epson T215120-AL Tinta Negra WorkForce">
+                    <div class="card-body" id="inicio-cardofimpresora">
+                        <h5 class="card-title" id="iniciotitulo5">Epson T215120-AL Tinta Negra</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="inicioprecio5">122</p>
+                        <small><span id="iniciodescuento5">40</span><span>% descuento</span></small>
+                        <button type="button" class="btn btn-primary"
+                            onclick="agregar('iniciotitulo5','inicioprecio5','iniciodescuento5')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-12">
+                <div class="card" style="width: 18rem;" id="inicio-card">
+                    <img src="imagenes/tintaBrother.jpeg" class="card-img-top" alt="tintabrother">
+                    <div class="card-body" id="inicio-cardofimpresora">
+                        <h5 class="card-title" id="iniciotitulo6">Epson tinta brother Esp</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="inicioprecio6">140</p>
+                        <small><span id="iniciodescuento6">10</span><span>% descuento</span></small>
+                        <button type="button" class="btn btn-primary"
+                            onclick="agregar('iniciotitulo6','inicioprecio6','iniciodescuento6')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-1">
+        <div class="row text-center">
+            <div class="col" id="inicio-tituloofertasimpresoras">
+                <h3>Nuestra Ofertas de Papeles</h3>
+                <p>No esperes mas te brindamos la mejores ofertas</p>
+            </div>
+        </div>
+        <div class="row" id="inicio-filaimpresoras">
+            <div class="col-lg-4 col-12">
+                <div class="card" style="width: 18rem;" id="inicio-card">
+                    <img src="imagenes/papel03.jpeg" alt="Mica transparente serigrafia A1">
+                    <div class="card-body" id="inicio-cardofimpresora">
+                        <h5 class="card-title" id="iniciotitulo7">Mica transparente serigrafia A1</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="inicioprecio7">122</p>
+                        <small><span id="iniciodescuento7">40</span><span>% descuento</span></small>
+                        <button type="button" class="btn btn-primary"
+                            onclick="agregar('iniciotitulo7','inicioprecio7','iniciodescuento7')">Comprar</button>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-12">
+                <div class="card" style="width: 18rem;" id="inicio-card">
+                    <img src="imagenes/papel04.jpeg" alt="Papel fotografico RC de alto brillo resistente al agua A0">
+                    <div class="card-body" id="inicio-cardofimpresora">
+                        <h5 class="card-title" id="iniciotitulo8">Papel fotografico RC de alto brillo</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="inicioprecio8">281</p>
+                        <small><span id="iniciodescuento8">28</span><span>% descuento</span></small>
+                        <button type="button" class="btn btn-primary"
+                            onclick="agregar('iniciotitulo8','inicioprecio8','iniciodescuento8')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-12">
+                <div class="card" style="width: 18rem;" id="inicio-card">
+                    <img src="imagenes/papel01.jpeg" class="card-img-top" alt="tintabrother">
+                    <div class="card-body" id="inicio-cardofimpresora">
+                        <h5 class="card-title" id="iniciotitulo9">Papel brother Esp</h5>
+                        <small class="card-text">Precio : S/.</small>
+                        <p id="inicioprecio9">233</p>
+                        <small><span id="iniciodescuento9">10</span><span>% descuento</span></small>
+                        <button type="button" class="btn btn-primary"
+                            onclick="agregar('iniciotitulo9','inicioprecio9','iniciodescuento9')">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="inicio-contenedormarca">
+        <h2>Nuestros Marcas</h2>
+        <div class="row" id="inicio-marca">
+            <div class="col-lg-3">
+                <div class="card text-bg-dark">
+                    <img src="imagenes/marcaHP.png" class="card-img" alt="...">
+                    <div class="card-img-overlay">
+                        <h5 class="card-title">Heweel packard</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3">
+                <div class="card text-bg-dark">
+                    <img src="imagenes/marcaCanon.png" class="card-img" alt="...">
+                    <div class="card-img-overlay">
+                        <h5 class="card-title">Canon</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3">
+                <div class="card text-bg-dark">
+                    <img src="imagenes/marcaEpson.png" class="card-img" alt="...">
+                    <div class="card-img-overlay">
+                        <h5 class="card-title">Epson</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3">
+                <div class="card text-bg-dark">
+                    <img src="imagenes/marcaRico.png" class="card-img" alt="...">
+                    <div class="card-img-overlay">
+                        <h5 class="card-title">Ricoh</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row" id="inicio-marca">
+            <div class="col-lg-3">
+                <div class="card text-bg-dark">
+                    <img src="imagenes/maracXerox.png" class="card-img" alt="...">
+                    <div class="card-img-overlay">
+                        <h5 class="card-title">Xerox</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3">
+                <div class="card text-bg-dark">
+                    <img src="imagenes/marcaBrother.png" class="card-img" alt="...">
+                    <div class="card-img-overlay">
+                        <h5 class="card-title">Brother</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3">
+                <div class="card text-bg-dark">
+                    <img src="imagenes/marcaOKI.png" class="card-img" alt="...">
+                    <div class="card-img-overlay">
+                        <h5 class="card-title">OKI Printing Solutions</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3">
+                <div class="card text-bg-dark">
+                    <img src="imagenes/marcaSmasung.png" class="card-img" alt="...">
+                    <div class="card-img-overlay">
+                        <h5 class="card-title">Samsung</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal Bootstrap -->
+        <div class="modal fade" id="iniciomodal" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <!-- Encabezado -->
+                    <div class="modal-header text-white">
+                        <h5 class="modal-title">¡GRACIAS POR SU COMPRA!</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <!-- Cuerpo -->
+                    <div class="modal-body">
+                        <h6 id="titulocomprainicio"></h6>
+                        <p id="mensajecomprainicio"></p>
+                    </div>
+
+                    <div id="iniciocajafactura">
+                        <div id="iniciocuerpomsj"></div>
+                        <div id="iniciocuerpomsjtot"></div>
+                    </div>
+
+
+                    <!-- Pie -->
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <footer class="container" id="inicio-pie">
+        <div class="card text-bg-dark" id="mapa-inicio">
+            <!-- Aquí va el mapa incrustado -->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6501.748227310974!2d-77.0320091876033!3d-12.108802488083372!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c814c6af8f59%3A0x14020d73d670ae84!2sAv.%20Petit%20Thouars%204621%2C%20Miraflores%2015046!5e1!3m2!1ses-419!2spe!4v1777007554531!5m2!1ses-419!2spe"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" class="card-img">
+            </iframe>
+
+            <div class="card-body">
+                <h4 class="card-title">Nuestra Ubicacion</h4>
+            </div>
+        </div>
+
+        <div class="caja-pie">
+            <div class="row" id="inicio-informacion">
+                <div class="col-lg-3 col-md-6" id="inicio-infocol">
+                    <h4>Contactenos</h4>
+                    <ul>
+                        <li>Avenida Petit Thouars 4621, Miraflores, Lima</li>
+                        <li>Telefono: 01-3318542</li>
+                        <li>Correo: ventas@PrintMax.com</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6" id="inicio-infocol">
+                    <h4>Seguridad</h4>
+                    <ul>
+                        <li>Politica de Envio</li>
+                        <li>Devoluciones</li>
+                        <li>Pagos y Envios</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-12" id="inicio-infocol">
+                    <h4>Soporte</h4>
+                    <ul>
+                        <li>FAQ</li>
+                        <li>Chat en línea</li>
+                        <li>Atención personalizada</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <p>Tienda Virtual PrintMax— Todos los derechos reservados</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"> </script>
+    <script src="scrip.js"></script>
+
+
+</body>
+
+</html>
